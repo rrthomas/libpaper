@@ -46,8 +46,12 @@ information.
 
 # Building from git
 
-To build from git, you need the following extra programs installed:
-git, automake, autoconf, help2man.
+To build from git, install the following extra programs: Git, GNU Autoconf
+(2.71 or newer), Automake, GNU Libtool, GnuPG, help2man, GNU M4, Perl and tar.
+The minimum versions checked by `bootstrap` are specified in
+[`bootstrap.conf`](bootstrap.conf) and [`configure.ac`](configure.ac).
+For examples of installing dependencies on supported platforms, see the
+[CI workflow](.github/workflows/c-cpp.yml).
 
 Having cloned the repository, run: `./bootstrap`, and follow the
 instructions for building from source.
